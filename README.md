@@ -63,9 +63,9 @@
 ## Latest Posts from [xice.cx](https://xice.cx)
 
 <!-- BLOG-POST-LIST:START -->
+- [tailscale内嵌singbox指南，解决代理和ts无法共存的问题](https://xice.cx/posts/singbox+tailscale/)
 - [iPhone很实用的cardDAV技巧](https://xice.cx/posts/cardav/)
 - [读流动的盛宴有感，聊聊感情和恋爱](https://xice.cx/posts/love/)
 - [关于中国社会结构](https://xice.cx/posts/aboutChina/)
 - [程序员为什么为编程语言发起圣战？技术族群主义的结构分析](https://xice.cx/posts/Techno-Tribalism/)
-- [大疆的傲慢与代价：从GeekCon报警事件说起](https://xice.cx/posts/dji/)
 <!-- BLOG-POST-LIST:END -->
