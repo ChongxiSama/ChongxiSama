@@ -24,26 +24,26 @@ export default function GridGuides() {
 
   return (
     <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-50">
-      <div className="h-full w-full px-6 sm:px-10 md:px-16 xl:px-24">
+      <div className="mx-auto h-full w-full max-w-5xl px-6 sm:px-10 md:px-12">
         <div className="relative h-full">
           <div
             className="absolute inset-0"
             style={{
               backgroundImage:
-                "repeating-linear-gradient(to bottom, rgb(229 72 77 / 0.07) 0 1px, transparent 1px 32px)",
+                "repeating-linear-gradient(to bottom, rgb(225 37 27 / 0.08) 0 1px, transparent 1px 32px)",
             }}
           />
           <div className="relative grid h-full grid-cols-12 gap-8">
             {Array.from({ length: COLUMNS }).map((_, index) => (
               <div
                 key={index}
-                className="h-full border-x border-[#E5484D]/20 bg-[#E5484D]/[0.04]"
+                className="h-full border-x border-accent/20 bg-accent/[0.04]"
               />
             ))}
           </div>
         </div>
       </div>
-      <div className="absolute bottom-3 right-3 bg-carbon px-2 py-1 font-mono text-[9px] text-paper">
+      <div className="absolute bottom-3 right-3 bg-carbon px-2 py-1 font-mono text-[10px] text-paper">
         G · grid
       </div>
     </div>

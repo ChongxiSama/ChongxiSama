@@ -56,13 +56,6 @@ export const allLinks: LinkNode[] = [
     handle: "CEPATO",
     icon: "steam",
   },
-  {
-    name: "Monitor",
-    url: "https://mai.chongxi.us",
-    tag: "Monitor",
-    handle: "mai.chongxi.us",
-    icon: "monitor",
-  },
 ];
 
 export const projects: Project[] = [
